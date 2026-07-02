@@ -1,0 +1,22 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/my/mydevices",
+    "pages/my/mydevicedetail",
+    "pages/my/myfamily",
+    "pages/my/mysettings",
+    "pages/my/mymessages",
+    "pages/plancenter/plancenter",
+    "pages/smart/smartdetails",
+    "pages/my/myhomehealth",
+    "pages/my/mylogin",
+    "pages/store/storehome",
+    "pages/store/storeproduct",
+    "pages/store/storecategory",
+    "pages/store/storeorders",
+    "pages/store/storeservice",
+    "pages/store/storecart",
+    "pages/store/storetracking",
+    "pages/store/storeaddress"
+  ]
+}

@@ -159,8 +159,8 @@ export class HuaweiCloudApi {
       }
     };
 
-    return new Promise((resolve, reject) => {
-      const h = http.createHttp();
+    const h: http.HttpRequest = http.createHttp();
+    return new Promise<string>((resolve, reject) => {
       HuaweiCloudApi.debugLog('getToken', `开始请求 IAM Token：${HuaweiCloudApi.IAM_URL}`);
       h.request(
         HuaweiCloudApi.IAM_URL,
@@ -194,6 +194,8 @@ export class HuaweiCloudApi {
           }
         }
       );
+    }).finally(() => {
+      h.destroy();
     });
   }
 
